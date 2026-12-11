@@ -1,1 +1,1 @@
-Learning Github API (GET, POST, PUT, PATCH)
+When giving more details on the error, the HTTP Status Code and Custom Error Code must be different.
